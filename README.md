@@ -1,143 +1,83 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=4F46E5,7C3AED&height=200&section=header&text=Ahmad%20Mudasir&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer%20%7C%20CS%20Graduate&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:7C3AED&height=220&section=header&text=Mudasir%20Ahmad&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20MERN%20Developer%20%E2%80%A2%20Building%20B2B%20SaaS&descAlignY=58&descSize=18" width="100%"/>
+
+<a href="https://mudasirahmad.site/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=640&lines=2%2B+years+shipping+production+web+apps;React+%E2%80%A2+Node.js+%E2%80%A2+MongoDB+%E2%80%A2+PostgreSQL;Currently+building+B2B+SaaS+%40+Terapage;Open+to+full-time+%26+remote+roles" alt="Typing SVG" />
+</a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logoColor=white)](https://portfolio-using-react-beta.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mudasir-ahmad1/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ahmad-Mudasir)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmadmudasircs@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mudasirahmad.site-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mudasirahmad.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mudasir-ahmad1/)
+[![Email](https://img.shields.io/badge/Email-Hire_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmadmudasircs@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-Download-10B981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://mudasirahmad.site/MudasirAhmadResume-i.pdf)
+
+![Open to work](https://img.shields.io/badge/Status-Open_to_Opportunities-22C55E?style=flat-square)
+![Location](https://img.shields.io/badge/Based_in-Peshawar,_Pakistan-6366F1?style=flat-square)
+![Remote](https://img.shields.io/badge/Works-Remote_%7C_Hybrid-0EA5E9?style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=Ahmad-Mudasir&label=Profile%20Views&color=7C3AED&style=flat-square)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
+
+I'm a **Full-Stack MERN Developer** with **2+ years of professional experience** building production web applications — from pixel-perfect React frontends to REST APIs, background job systems and role-based SaaS platforms.
+
+Right now I'm working remotely on **[Terapage](https://www.app.terapage.ai/)**, a multi-role B2B SaaS platform for qualitative research teams, where I own features end to end: UI, API, database and the background workers behind them.
 
 ```javascript
 const mudasir = {
-  role:        "MERN Stack Developer",
-  education:   "BSCS Graduate (2024)",
-  location:    "Peshawar, Pakistan 🇵🇰",
-  experience:  "1+ Year Professional Development",
-  currentWork: "Building a B2B SaaS Research Platform (Terapage)",
-  passion:     ["Clean Code", "Problem Solving", "Scalable Systems"],
-  funFact:     "I turn coffee into code ☕ → 💻",
+  role:        "Full-Stack Developer (MERN)",
+  experience:  "2+ years — Terapage, Kalam4SSolutions, Deventia, 2ndPlace",
+  currentWork: "B2B SaaS research platform @ Terapage (Remote)",
+  education:   "BS Computer Science — CGPA 3.59 / 4.0 (Top 5 of batch)",
+  strengths:   ["Clean, reviewable code", "Owning features end to end", "Debugging production issues"],
+  languages:   ["English (Professional)", "Urdu (Native)"],
+  lookingFor:  "Full-time / remote roles in product-focused teams",
 };
 ```
 
 ---
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-0081CB?style=flat-square&logo=mui&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-
-</div>
-
----
-
-## 💼 Professional Experience
-
-### MERN Stack Developer — **Terapage** *(B2B SaaS Research Platform)*
-
-> Terapage is a multi-role SaaS platform for qualitative research teams — enabling workspaces, research studies, participant management, and AI-driven activities.
-
-- 🏗️ Built **Super Admin Jobs Dashboard** — real-time monitoring of 20 background cron jobs with manual controls, execution logs, and retry on failure
-- 📊 Integrated **Activity Quota Tracking** — full UI with stepper controls across workspace create/edit flows, enforced on backend
-- 🐛 Fixed **Researcher Side UI/UX** — reports, publish menu, emoji search, label consistency, and pagination fixes
-- 🔐 Resolved **RBAC & Data Issues** — participant dashboard accuracy, role-based access, and validation logic
-- 🌍 Maintained **i18n translation files** — resolved JSON merge conflicts and missing translation hooks causing UAT crashes
-
----
-
-## 🚀 Featured Projects
+## 🎯 What I Bring to a Team
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📋 TaskFlow
-**Real-time Task Management**
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/-Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white)
-
-Trello-like interface with live updates, team collaboration, and real-time sync.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://task-manager-fullstack-eta.vercel.app)
+**🖥️ Frontend that ships**
+- React, Redux Toolkit, TypeScript, MUI, Tailwind
+- Figma → pixel-perfect, responsive components
+- i18n (multi-language) and accessible UI
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💸 SharePay
-**Expense Splitting App**
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-Cost splitting, PDF receipt generation, and participant management.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=netlify&logoColor=white)](https://sharepayy.netlify.app)
+**⚙️ Backend that scales**
+- Node.js / Express REST APIs, JWT auth & RBAC
+- MongoDB (Mongoose) and PostgreSQL (Prisma)
+- Cron workers, Socket.io real-time, AWS S3
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🌐 Portfolio
-**Personal Website**
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Framer](https://img.shields.io/badge/-Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-
-Multi-language support, smooth animations, and fully responsive design.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-using-react-beta.vercel.app)
+**🧪 Production mindset**
+- Fixes UAT/production bugs fast and at the root
+- Code reviews, refactoring, consistent UI patterns
+- Comfortable in large, multi-role codebases
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔧 More Coming Soon...
-
-Currently building new projects focused on:
-- Microservices architecture
-- Cloud deployment (AWS)
-- Advanced React patterns
-
-Stay tuned! 🚀
+**🤝 Remote-ready collaborator**
+- Async work with designers, PMs and QA
+- Clear PRs, written updates, Slack / Jira workflow
+- Delivered across 4 teams so far
 
 </td>
 </tr>
@@ -145,47 +85,196 @@ Stay tuned! 🚀
 
 ---
 
-## 📊 GitHub Stats
+## 💼 Experience
+
+### 🟣 Full-Stack MERN Developer — [Terapage](https://www.app.terapage.ai/) · *Remote · May 2026 – Present*
+> B2B SaaS platform for qualitative research teams — workspaces, studies, participant management and AI-driven activities across **Super Admin, Researcher and Participant** roles.
+
+- 🏗️ Built the **Super Admin Jobs Dashboard** to monitor **20+ background cron jobs** in real time — run/stop controls, execution logs, automatic retry on failure and health monitoring
+- 📊 Shipped **Activity Quota Tracking** end to end — stepper UI in workspace create/edit flows, with limits **enforced on the backend**
+- 🔐 Fixed **RBAC and participant-dashboard data accuracy** issues, plus notification 404s and validation logic
+- 🌍 Resolved **i18n crashes on UAT** (JSON merge conflicts, missing translation hooks) across translation files
+- 🎨 Improved the **Researcher experience** — reports, publish menu, emoji search, labels and pagination
+
+`React` `Redux Toolkit` `MUI` `i18next` `Node.js` `Express` `MongoDB` `Mongoose` `node-cron` `Socket.io` `AWS S3` `JWT` `VideoSDK`
+
+### 🔵 Software Engineer — Kalam4SSolutions · *Islamabad · Jul 2024 – Present*
+- Built high-performance React + Material UI frontends with designers for **pixel-perfect** delivery
+- Designed and integrated **REST APIs in TypeScript, Node.js and PostgreSQL** within a **microservices architecture**
+- Ran code reviews and refactors that **reduced frontend bugs** through consistent UI patterns
+- Worked on **SmartCashFlow**, a receivables-automation product (90% of receivables paid early, 30% less management effort)
+
+`TypeScript` `React` `Material UI` `SCSS` `Node.js` `Express` `PostgreSQL` `Figma`
+
+### 🟢 MERN Stack Developer — [Deventia](https://deventiatech.com/)
+- Built scalable web apps and REST APIs, integrated third-party services, and shipped the company website from Figma in **Next.js + Tailwind**
+
+### 🟠 Frontend Developer Intern — [2ndPlace](https://www.2ndplace.site/) · *Lahore · Apr 2024 – Jul 2024*
+- Built responsive React + MUI features for a live platform to discover hostels, hotels and restaurants worldwide
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 Terapage
+**B2B SaaS Research Platform** · *Production*
+
+Multi-role SaaS for research teams. My work: jobs dashboard for 20+ cron workers, quota tracking, RBAC and i18n fixes.
+
+`React` `Redux` `Node.js` `MongoDB` `Socket.io` `AWS S3`
+
+[![Live](https://img.shields.io/badge/Live-app.terapage.ai-4F46E5?style=flat-square&logo=googlechrome&logoColor=white)](https://www.app.terapage.ai/)
+
+</td>
+<td width="50%" valign="top">
+
+### 📋 TaskFlow
+**Real-time Task Management**
+
+Trello-style board with live multi-user sync over Socket.IO, task categories and team collaboration.
+
+`React` `Tailwind` `Node.js` `PostgreSQL` `Prisma` `Socket.IO`
+
+[![Live](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://task-manager-fullstack-eta.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 ChinarShop
+**Full-Stack E-commerce**
+
+Product catalogue, cart and admin dashboard, JWT authentication and Cloudinary image storage.
+
+`React` `Node.js` `Express` `MongoDB` `JWT` `Cloudinary`
+
+[![Live](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=vercel&logoColor=white)](https://chinar-shop.vercel.app/)
+[![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Ahmad-Mudasir/ChinarShop)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 AI-Powered Portfolio
+**Personal Website**
+
+Multi-language (EN / DE / UR), AI chat assistant with retrieval over my experience, voice agent, smooth animations.
+
+`React` `Tailwind` `Framer Motion` `Gemini API` `i18n`
+
+[![Live](https://img.shields.io/badge/Live-mudasirahmad.site-4F46E5?style=flat-square&logo=googlechrome&logoColor=white)](https://mudasirahmad.site/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💸 SharePay
+**Expense Splitting App**
+
+Split costs by category and participant, auto-calculate each share, and generate PDF receipts.
+
+`JavaScript` `HTML` `CSS` `Firebase`
+
+[![Live](https://img.shields.io/badge/Live_Demo-000?style=flat-square&logo=netlify&logoColor=white)](https://sharepayy.netlify.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏨 2ndPlace
+**Travel Discovery Platform** · *Production*
+
+Live platform to discover hostels, hotels and restaurants worldwide — frontend contributions in React + MUI.
+
+`React` `Material UI` `Node.js` `Express`
+
+[![Live](https://img.shields.io/badge/Live-2ndplace.site-000?style=flat-square&logo=googlechrome&logoColor=white)](https://www.2ndplace.site/)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Ahmad-Mudasir&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmad-Mudasir&layout=compact&theme=tokyonight&langs_count=8&hide_border=true"/>
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,materialui,html,css,sass&perline=10" />
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmad-Mudasir&theme=tokyonight&hide_border=true"/>
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,prisma,firebase,python,fastapi&perline=10" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=Ahmad-Mudasir&label=Profile+Views&color=4F46E5&style=flat-square)
+**Cloud, Tools & Design**<br/>
+<img src="https://skillicons.dev/icons?i=aws,git,github,vercel,postman,vscode,figma,npm&perline=10" />
 
 </div>
 
 ---
 
-## 🏆 Highlights
+## 🎓 Education & Achievements
 
-<div align="center">
+**BS Computer Science** — University of Agriculture Peshawar *(2020 – 2024)* · **CGPA 3.59 / 4.0**
 
-| 🎓 Education | 💼 Experience | 🚀 Projects | 🌍 Location |
-|:---:|:---:|:---:|:---:|
-| BSCS Graduate 2024 | 1+ Year Professional | 3+ Live Projects | Peshawar, Pakistan |
+- 🏅 Ranked in the **top 5** of the Computer Science batch
+- 🎓 **HEC Scholarship** — fully funded tuition on merit
+- 💻 **Prime Minister's Laptop Scheme** awardee for academic excellence
 
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-If you want to collaborate, discuss tech, or just say hi — feel free to reach out!
-
-[![Portfolio](https://img.shields.io/badge/🌐_Visit_Portfolio-000000?style=for-the-badge)](https://portfolio-using-react-beta.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mudasir-ahmad1/)
-[![Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmadmudasircs@gmail.com)
-
+<details>
+<summary><b>📜 Certifications (13 verified) — click to expand</b></summary>
 <br/>
 
-> *"Code is like humor. When you have to explain it, it's bad."* — Cory House
+| Certification | Issuer | Verify |
+|---|---|:---:|
+| Advanced React | Meta | [✔](https://coursera.org/verify/IK6UY25YX3ZU) |
+| Programming with JavaScript | Meta | [✔](https://coursera.org/verify/5R49XA9J4HUS) |
+| Next.js | Scrimba · Coursera | [✔](https://coursera.org/verify/YXUPA6T45YX9) |
+| TypeScript | Scrimba · Coursera | [✔](https://coursera.org/verify/G6OYMJZ0Z3JW) |
+| Redux in JavaScript and React | Scrimba · Coursera | [✔](https://coursera.org/verify/J0QSUNGN9WAN) |
+| Tailwind CSS | Scrimba · Coursera | [✔](https://coursera.org/verify/2X5G3JAM5JZY) |
+| From Figma to Code | Scrimba · Coursera | [✔](https://coursera.org/verify/PNLMFE7Y6VY2) |
+| Learn to Code with AI | Scrimba · Coursera | [✔](https://coursera.org/verify/DE402N6I6E6P) |
+| Build a Responsive Website with HTML & CSS | Scrimba · Coursera | [✔](https://coursera.org/verify/FY3507IHLV88) |
+| Front-end Development with ReactJS | Coursera | [✔](https://coursera.org/verify/7Q5YXZTTJUMW) |
+| Managing Databases — End to End Web Dev | Board Infinity | [✔](https://coursera.org/verify/4C1D03DL9T21) |
+| Database Management Essentials | University of Colorado | [✔](https://coursera.org/verify/39G9AHCEXQ6Y) |
+| Programming for Everybody (Python) | University of Michigan | [✔](https://coursera.org/verify/P572CFFAR3CF) |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=4F46E5,7C3AED&height=100&section=footer" width="100%"/>
+</details>
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahmad-Mudasir&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmad-Mudasir&layout=compact&theme=tokyonight&langs_count=8&hide_border=true" />
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=Ahmad-Mudasir&theme=tokyonight&hide_border=true" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmad-Mudasir&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## 🤝 Let's Work Together
+
+<div align="center">
+
+I'm **open to full-time and remote roles** as a Full-Stack / MERN / React developer.<br/>
+If your team builds products people use every day, I'd love to talk.
+
+[![Portfolio](https://img.shields.io/badge/Visit_Portfolio-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mudasirahmad.site/)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mudasir-ahmad1/)
+[![Email](https://img.shields.io/badge/ahmadmudasircs@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmadmudasircs@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:7C3AED&height=110&section=footer" width="100%"/>
 
 </div>
